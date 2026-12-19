@@ -16,7 +16,9 @@
     "compile": "swc src -d dist --strip-leading-paths --copy-files",
     "generate": "pnpx prisma@7.8.0 generate",
     "gather": "pnpx tsx generator.ts",
+    "sync:shards": "pnpx tsx generator.ts --sync-shards",
     "format": "pnpx prisma@7.8.0 format",
+    "format:shards": "pnpx tsx generator.ts --format-shards",
     "build": "pnpm gather && pnpm generate && pnpm format && pnpm compile",
     "lint": "eslint . --fix"
   },
